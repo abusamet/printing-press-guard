@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "printing-press-guard"
+version = "0.1.0"
+description = "Offline printing-press job audit for Bangladesh print shops: overdue, proof, paper, advance and balance leaks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "printing-press", "job-tracking", "small-business"]
+
+[project.scripts]
+printing-press-guard = "printing_press_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["printing_press_guard*"]
