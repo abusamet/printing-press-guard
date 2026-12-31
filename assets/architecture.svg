@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#0b1f3a"/>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle">
+<rect x="30" y="105" width="200" height="90" rx="12" fill="#123a5f" stroke="#7ee8c7"/>
+<text x="130" y="145">jobs.csv</text><text x="130" y="172" font-size="15" fill="#cfe8ff">quote · advance · proof</text>
+<rect x="300" y="105" width="220" height="90" rx="12" fill="#123a5f" stroke="#d4af37"/>
+<text x="410" y="145">Audit engine</text><text x="410" y="172" font-size="15" fill="#cfe8ff">flags + verdicts</text>
+<rect x="590" y="105" width="240" height="90" rx="12" fill="#123a5f" stroke="#7ee8c7"/>
+<text x="710" y="145">Money summary</text><text x="710" y="172" font-size="15" fill="#cfe8ff">receivable · overdue value</text>
+<rect x="900" y="105" width="260" height="90" rx="12" fill="#123a5f" stroke="#d4af37"/>
+<text x="1030" y="145">EN / BN drafts</text><text x="1030" y="172" font-size="15" fill="#cfe8ff">text · JSON · CSV · strict</text>
+</g>
+<g stroke="#7ee8c7" stroke-width="4"><path d="M230 150 H292"/><path d="M520 150 H582"/><path d="M830 150 H892"/></g>
+<text x="600" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">How it flows</text>
+</svg>
