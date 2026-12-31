@@ -1,0 +1,6 @@
+job_id,customer,phone,item,quantity,unit_price,total,advance,paid,order_date,promise_date,delivered_date,status,proof_approved,paper_stock_ream,paper_needed_ream,design_charge,finishing_charge
+J-101,Rahim Traders,01710000001,Visiting card,1000,2.5,2500,1000,0,2026-12-28,2026-12-30,,ready,yes,5,1,0,0
+J-102,City School,01710000002,Question paper,2000,4,8000,0,0,2026-12-29,2026-12-31,,printing,no,3,6,0,0
+J-103,Nila Boutique,01710000003,Shopping bag,500,18,9500,4500,4500,2026-12-20,2026-12-25,2026-12-25,delivered,yes,10,4,300,200
+J-104,Karim Enterprise,01710000004,Letterhead pad,100,120,12000,6000,0,2026-12-30,2027-01-03,,design,no,8,2,500,0
+J-105,Green Pharmacy,01710000005,Leaflet,5000,1.8,9000,9000,1000,2026-12-27,2026-12-29,,finishing,yes,12,5,0,0
